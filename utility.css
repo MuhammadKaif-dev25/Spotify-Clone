@@ -1,0 +1,24 @@
+
+.flex{
+    display: flex;
+}
+.justify-cntr{
+    justify-content: center;
+}
+.align-cntr{
+    align-items: center;
+}
+.left{
+    width: 25vw;
+}
+.right{
+    width: 75vw;
+}
+.bg-grey{
+    background-color: #2c2b2b;
+    color: white;
+}
+.bg-black{
+    background-color: black;
+    color: #615e5e;
+}
