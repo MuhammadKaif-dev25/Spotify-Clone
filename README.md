@@ -2,7 +2,6 @@
 
 A frontend clone of Spotify's web player — built to actually *function*, not just look the part. Songs are loaded dynamically from a local server, organized into albums, and playable through a fully working player bar with live progress tracking.
 
-🔗 **Live Demo:** [  ]
 
 ---
 
@@ -23,8 +22,3 @@ A frontend clone of Spotify's web player — built to actually *function*, not j
 - CSS3 (Flexbox, custom properties, responsive design)
 - Vanilla JavaScript (DOM manipulation, Fetch API, event delegation)
 - Font Awesome (icons)
-- [Tidio](https://www.tidio.com/) (chat widget)
-
----
-
-## 📂 Project Structure
