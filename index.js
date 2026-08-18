@@ -16,8 +16,8 @@ let libraryTitle = document.querySelector(".library-title");
 // folder = "" for the root /songs/ folder, or "pop", "rock", etc. for a subfolder
 async function getSongs(folder = "") {
     let url = folder
-        ? `http://127.0.0.1:3000/songs/${folder}/`
-        : `http://127.0.0.1:3000/songs/music/`;
+         ? `/songs/${folder}/`
+        : `/songs/Music/`;
 
     let data = await fetch(url);
     let response = await data.text();
